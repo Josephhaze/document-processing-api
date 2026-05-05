@@ -1,0 +1,9 @@
+dib:
+  conventional:
+    salaried_resident:
+      - "dib_referal_form"
+      - "hf_application_form"
+  Islamic:
+    salaried_resident:
+      - "dib_referal_form"
+      - "hf_application_form"

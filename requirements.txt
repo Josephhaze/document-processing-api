@@ -1,0 +1,7 @@
+pydantic == 2.12.5
+PyPDFForm == 4.6.2
+pydantic-settings == 2.13.1
+PyYAML == 6.0.3
+fastapi == 0.133.1
+uvicorn == 0.41.0
+pytest == 9.0.0

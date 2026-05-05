@@ -1,0 +1,129 @@
+# mapping/schemas/dib_conventional.yaml
+#
+# Mapping schema for: DIB Bank, Conventional Mortgage Product
+# Each entry maps one PDF form field to its data source and resolver.
+
+bank: dib
+product: conventional
+
+fields:
+  - pdf_field_key: "First_Name"
+    source_key: "first_name"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Last_Name"
+    source_key: "last_name"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Date_of_Birth"
+    source_key: "date_of_birth"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Broker_Name"
+    source_key: "broker_name"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Referring_Staff_Broker"
+    source_key: "referring_staff_broker"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Broker_Mobile"
+    source_key: "broker_mobile"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Broker_Email"
+    source_key: "broker_email"
+    resolver_type: "direct"
+
+  - pdf_field_key: "City"
+    source_key: "city"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Email"
+    source_key: "email"
+    resolver_type: "direct"
+
+  - pdf_field_key: "POBox"
+    source_key: "pobox"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Mobile"
+    source_key: "mobile"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Remarks"
+    source_key: "remarks"
+    resolver_type: "direct"
+
+  - pdf_field_key: "MyHome_Rel"
+    source_key: "myhome_rel"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Rate_Review_Option"
+    source_key: "rate_review_option"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Rate_Review_Period"
+    source_key: "rate_review_period"
+    resolver_type: "direct"
+
+  - pdf_field_key: "MyHome_Customer_Name"
+    source_key: "myhome_customer_name"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Signature_Date"
+    source_key: "signature_date"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Is_Life_Takaful"
+    source_key: "is_life_takaful"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Is_Property_Takaful"
+    source_key: "is_property_takaful"
+    resolver_type: "direct"
+
+  - pdf_field_key: "No_of_Applicants"
+    source_key: "no_of_applicants"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Preferred_Language"
+    source_key: "preferred_language"
+    resolver_type: "direct"
+
+  -----
+  - pdf_field_key: "Tenure_of_Finance"
+    source_key: "tenure_of_finance"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Applicant_Type"
+    source_key: "applicant_type"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Rate_Review_Period"
+    source_key: "rate_review_period"
+    resolver_type: "direct"
+
+  - pdf_field_key: "MyHome_Customer_Name"
+    source_key: "myhome_customer_name"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Signature_Date"
+    source_key: "signature_date"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Is_Life_Takaful"
+    source_key: "is_life_takaful"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Is_Property_Takaful"
+    source_key: "is_property_takaful"
+    resolver_type: "direct"
+
+  - pdf_field_key: "No_of_Applicants"
+    source_key: "no_of_applicants"
+    resolver_type: "direct"
+
+  - pdf_field_key: "Preferred_Language"
+    source_key: "preferred_language"
+    resolver_type: "direct"
